@@ -1,4 +1,4 @@
-# vercel-target-domain-relay
+# target-domain-relay
 
 A minimal Vercel Edge HTTP relay that forwards all incoming paths to a backend
 defined by the `TARGET_DOMAIN` environment variable.
